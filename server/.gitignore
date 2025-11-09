@@ -1,0 +1,28 @@
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- Dependencies ---
+# Ignore node_modules in the root, server, and client folders
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# --- Build Output ---
+# Ignore React build folders
+client/build/
+client/dist/
+
+# --- Logs ---
+*.log
+npm-debug.log*
+
+# --- OS / System ---
+.DS_Store
+Thumbs.db
+
+# --- IDE ---
+.vscode/
+.idea/
